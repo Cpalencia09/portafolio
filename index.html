@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carlos Palencia — Desarrollador Full Stack</title>
+<meta name="description" content="Desarrollador Full Stack en Caracas, Venezuela. Aplicaciones web de principio a fin: interfaz, backend, APIs y despliegue. Disponible para proyectos freelance.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="page">
+
+  <canvas id="fieldCanvas" class="field-canvas" aria-hidden="true"></canvas>
+  <div class="blob blob-accent" aria-hidden="true"></div>
+  <div class="blob blob-cyan" aria-hidden="true"></div>
+  <div class="grid-veil" aria-hidden="true"></div>
+  <div id="cursorRing" class="cursor-ring" aria-hidden="true"></div>
+
+  <nav class="site-nav">
+    <a href="#top" class="brand">
+      <span class="brand-dot"></span>
+      <span>carlos.palencia</span><span class="brand-parens">()</span>
+    </a>
+    <div class="nav-links">
+      <a href="#servicios" class="nav-link" data-en="Services">Servicios</a>
+      <a href="#proyectos" class="nav-link" data-en="Work">Proyectos</a>
+      <a href="#stack" class="nav-link" data-en="Stack">Stack</a>
+      <a href="#contacto" class="nav-link" data-en="Contact">Contacto</a>
+      <button type="button" id="langToggle" class="lang-toggle" aria-label="Cambiar idioma / Switch language">ES / <span class="lang-off">EN</span></button>
+    </div>
+  </nav>
+
+  <header id="top" class="hero">
+    <div class="badge" data-reveal>
+      <span class="badge-dot"></span>
+      <span data-en="Available for freelance projects">Disponible para proyectos freelance</span>
+    </div>
+    <h1 class="hero-title" data-reveal>Carlos<br><span class="hero-title-last">Palencia</span></h1>
+    <div class="hero-meta" data-reveal>
+      <span class="hero-caret-mark">&gt;</span>
+      <span data-en="Full Stack Developer">Desarrollador Full Stack</span>
+      <span class="sep">/</span>
+      <span data-en="Caracas, Venezuela">Caracas, Venezuela</span>
+      <span class="sep">/</span>
+      <span data-en="Remote &amp; hybrid">Remoto e híbrido</span>
+      <span class="hero-caret"></span>
+    </div>
+    <p class="hero-body" data-reveal data-en="I build web products end to end: the interface people see and the backend that makes it work. I like short conversations, clear deliveries, and code that whoever comes next can actually read.">Construyo productos web de principio a fin: la interfaz que la gente ve y el backend que la hace funcionar. Me gustan las conversaciones cortas, las entregas claras y el código que el siguiente puede leer.</p>
+    <div class="hero-actions" data-reveal>
+      <a href="https://wa.me/584242505307" target="_blank" rel="noopener" class="btn btn-primary" data-en="Chat on WhatsApp">Escríbeme por WhatsApp</a>
+      <a href="#proyectos" class="btn btn-ghost" data-en="See my work">Ver proyectos</a>
+      <a href="mailto:carlospalencia09@hotmail.com" class="btn btn-quiet">carlospalencia09@hotmail.com</a>
+    </div>
+  </header>
+
+  <section id="servicios" class="section">
+    <div class="section-head">
+      <span class="section-num">01 —</span>
+      <h2 data-en="What I can do for you">En qué te puedo ayudar</h2>
+    </div>
+    <div class="services">
+      <div class="service" data-reveal>
+        <div class="service-num">01</div>
+        <h3 data-en="Full stack web development">Desarrollo web full stack</h3>
+        <p data-en="Complete applications: interface, server, database and deployment. One person accountable for the whole thing.">Aplicaciones completas: interfaz, servidor, base de datos y despliegue. Una sola persona responsable de todo.</p>
+      </div>
+      <div class="service" data-reveal>
+        <div class="service-num">02</div>
+        <h3 data-en="Landing pages &amp; company sites">Landing pages y sitios corporativos</h3>
+        <p data-en="Fast, responsive, bilingual if you need it, and easy to update. Built to convert, not just to look nice.">Rápidos, responsivos, bilingües si lo necesitas y fáciles de actualizar. Hechos para convertir, no solo para verse bien.</p>
+      </div>
+      <div class="service" data-reveal>
+        <div class="service-num">03</div>
+        <h3 data-en="APIs &amp; integrations">APIs e integraciones</h3>
+        <p data-en="REST or GraphQL, payments, WhatsApp, third-party services. Connecting systems that were never meant to talk.">REST o GraphQL, pagos, WhatsApp, servicios de terceros. Conectar sistemas que no fueron pensados para hablarse.</p>
+      </div>
+      <div class="service" data-reveal>
+        <div class="service-num">04</div>
+        <h3 data-en="Maintenance &amp; performance">Mantenimiento y rendimiento</h3>
+        <p data-en="Your site already exists but it's slow, breaks, or nobody has touched it in two years. I pick it up from there.">Tu sitio ya existe pero va lento, se rompe o nadie lo toca desde hace dos años. Lo retomo desde ahí.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="proyectos" class="section">
+    <div class="section-head">
+      <span class="section-num">02 —</span>
+      <h2 data-en="Selected work">Proyectos</h2>
+    </div>
+    <div class="projects">
+
+      <article class="project project-accent" data-reveal>
+        <div class="project-shot">
+          <iframe src="https://cpalencia09.github.io/Vidsy/" title="Vidsy" loading="lazy" tabindex="-1"></iframe>
+          <div class="project-shot-veil"></div>
+        </div>
+        <div class="project-body">
+          <div class="project-head">
+            <h3>Vidsy</h3>
+            <span class="project-kind" data-en="Video editor">Editor de video</span>
+          </div>
+          <p data-en="A video editor that runs entirely in the browser: trim, crop, automatic subtitles and export. No file ever leaves the user's machine.">Un editor de video que corre entero en el navegador: cortar, recortar, subtítulos automáticos y exportar. Ningún archivo sale de la máquina del usuario.</p>
+          <div class="tags">
+            <span class="tag">JavaScript</span>
+            <span class="tag">Canvas API</span>
+            <span class="tag">Web Audio</span>
+            <span class="tag">CSS3</span>
+          </div>
+          <a href="https://cpalencia09.github.io/Vidsy/" target="_blank" rel="noopener" class="project-link" data-en="Open live site ↗">Ver en vivo ↗</a>
+        </div>
+      </article>
+
+      <article class="project project-cyan" data-reveal>
+        <div class="project-shot">
+          <iframe src="https://cpalencia09.github.io/JmJ-Pagina-Web/" title="JMJ Language Center" loading="lazy" tabindex="-1"></iframe>
+          <div class="project-shot-veil"></div>
+        </div>
+        <div class="project-body">
+          <div class="project-head">
+            <h3>JMJ Language Center</h3>
+            <span class="project-kind" data-en="Company site">Sitio corporativo</span>
+          </div>
+          <p data-en="Bilingual site for a legal and technical translation firm in Caracas: services, process, and a quote form that lands straight in WhatsApp.">Sitio bilingüe para una firma de traducción legal y técnica en Caracas: servicios, proceso y un formulario de cotización que llega directo a WhatsApp.</p>
+          <div class="tags">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">i18n</span>
+          </div>
+          <a href="https://cpalencia09.github.io/JmJ-Pagina-Web/" target="_blank" rel="noopener" class="project-link" data-en="Open live site ↗">Ver en vivo ↗</a>
+        </div>
+      </article>
+
+      <article class="project" data-reveal>
+        <div class="project-shot">
+          <iframe src="https://cpalencia09.github.io/totoandmichi/" title="Toto&amp;Michi" loading="lazy" tabindex="-1"></iframe>
+          <div class="project-shot-veil"></div>
+        </div>
+        <div class="project-body">
+          <div class="project-head">
+            <h3>Toto&amp;Michi</h3>
+            <span class="project-kind" data-en="Direct booking">Reserva directa</span>
+          </div>
+          <p data-en="Direct-booking site for four short-stay rentals in Miami: availability search, price comparison against the platforms, FAQ and a support chat. Bilingual and mobile-first.">Sitio de reserva directa para cuatro alojamientos en Miami: búsqueda de disponibilidad, comparativa de precio frente a las plataformas, FAQ y chat de soporte. Bilingüe y mobile-first.</p>
+          <div class="tags">
+            <span class="tag">JavaScript</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">i18n</span>
+            <span class="tag" data-en="Booking UX">UX de reservas</span>
+          </div>
+          <a href="https://cpalencia09.github.io/totoandmichi/" target="_blank" rel="noopener" class="project-link" data-en="Open live site ↗">Ver en vivo ↗</a>
+        </div>
+      </article>
+
+      <article class="project" data-reveal>
+        <div class="project-shot project-shot-empty">
+          <span class="shot-placeholder" data-en="project 4 screenshot">captura del proyecto 4</span>
+        </div>
+        <div class="project-body">
+          <div class="project-head">
+            <h3 data-en="Project 4">Proyecto 4</h3>
+            <span class="project-kind" data-en="Coming soon">Por publicar</span>
+          </div>
+          <p data-en="Same here: image, title, description and tags are ready to be swapped for your fourth project.">Igual aquí: imagen, título, descripción y etiquetas están listos para cambiarse por tu cuarto proyecto.</p>
+          <div class="tags">
+            <span class="tag">TypeScript</span>
+            <span class="tag">PostgreSQL</span>
+          </div>
+          <span class="project-link-soon" data-en="Link coming soon">Enlace próximamente</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>REACT</span><span class="marquee-sep">◆</span><span>NODE.JS</span><span class="marquee-sep">◆</span><span>TYPESCRIPT</span><span class="marquee-sep">◆</span><span>POSTGRESQL</span><span class="marquee-sep">◆</span><span>DOCKER</span><span class="marquee-sep">◆</span><span>MONGODB</span><span class="marquee-sep">◆</span><span>GRAPHQL</span><span class="marquee-sep">◆</span><span>GIT</span><span class="marquee-sep">◆</span>
+      <span>REACT</span><span class="marquee-sep">◆</span><span>NODE.JS</span><span class="marquee-sep">◆</span><span>TYPESCRIPT</span><span class="marquee-sep">◆</span><span>POSTGRESQL</span><span class="marquee-sep">◆</span><span>DOCKER</span><span class="marquee-sep">◆</span><span>MONGODB</span><span class="marquee-sep">◆</span><span>GRAPHQL</span><span class="marquee-sep">◆</span><span>GIT</span><span class="marquee-sep">◆</span>
+    </div>
+  </div>
+
+  <section id="stack" class="section">
+    <div class="section-head">
+      <span class="section-num">03 —</span>
+      <h2 data-en="Stack">Stack</h2>
+    </div>
+    <div class="stack">
+
+      <div class="stack-card stack-accent" data-reveal>
+        <div class="stack-label">01 / FRONTEND</div>
+        <h3 data-en="The interface people use">La interfaz que la gente usa</h3>
+        <div class="stack-list">
+          <div class="stack-item">HTML5</div>
+          <div class="stack-item">CSS3</div>
+          <div class="stack-item">JavaScript ES6+</div>
+          <div class="stack-item">TypeScript</div>
+          <div class="stack-item">React</div>
+          <div class="stack-item">Vue.js / Angular</div>
+        </div>
+      </div>
+
+      <div class="stack-card stack-cyan" data-reveal>
+        <div class="stack-label">02 / BACKEND</div>
+        <h3 data-en="The server and business logic">El servidor y la lógica de negocio</h3>
+        <div class="stack-list">
+          <div class="stack-item">Node.js</div>
+          <div class="stack-item">Python · Django / FastAPI</div>
+          <div class="stack-item">Java · Spring Boot</div>
+          <div class="stack-item">C# · .NET</div>
+          <div class="stack-item">PHP · Laravel</div>
+        </div>
+      </div>
+
+      <div class="stack-card" data-reveal>
+        <div class="stack-label">03 / DATA</div>
+        <h3 data-en="Where the information lives">Donde vive la información</h3>
+        <div class="stack-list">
+          <div class="stack-item">PostgreSQL</div>
+          <div class="stack-item">MySQL</div>
+          <div class="stack-item">MongoDB</div>
+          <div class="stack-item">SQL / NoSQL · JSON</div>
+        </div>
+      </div>
+
+      <div class="stack-card" data-reveal>
+        <div class="stack-label">04 / TOOLING</div>
+        <h3 data-en="Shipping and keeping it alive">Entregar y mantenerlo vivo</h3>
+        <div class="stack-list">
+          <div class="stack-item">Git &amp; GitHub</div>
+          <div class="stack-item">REST &amp; GraphQL</div>
+          <div class="stack-item">Docker</div>
+          <div class="stack-item">CI/CD · GitHub Pages</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="contacto" class="section section-contact">
+    <div class="section-head">
+      <span class="section-num">04 —</span>
+      <h2 data-en="Let's talk">Hablemos</h2>
+    </div>
+    <div class="contact">
+
+      <div class="contact-side" data-reveal>
+        <p class="contact-lead" data-en="Tell me what you need in two lines. I answer the same day, and if it isn't for me I'll tell you straight away.">Cuéntame en dos líneas qué necesitas. Respondo el mismo día, y si no es para mí te lo digo de una.</p>
+        <a href="https://wa.me/584242505307" target="_blank" rel="noopener" class="contact-card contact-card-accent">
+          <span class="contact-card-text">
+            <span class="contact-card-label">WHATSAPP</span>
+            <span class="contact-card-value">0424 250 5307</span>
+          </span>
+          <span class="contact-card-arrow">↗</span>
+        </a>
+        <a href="mailto:carlospalencia09@hotmail.com" class="contact-card contact-card-cyan">
+          <span class="contact-card-text">
+            <span class="contact-card-label">EMAIL</span>
+            <span class="contact-card-value contact-card-mail">carlospalencia09@hotmail.com</span>
+          </span>
+          <span class="contact-card-arrow">↗</span>
+        </a>
+        <div class="contact-where">
+          <span class="contact-where-dot"></span>
+          <span data-en="Caracas, Venezuela · UTC−4 · remote &amp; hybrid">Caracas, Venezuela · UTC−4 · remoto e híbrido</span>
+        </div>
+      </div>
+
+      <form id="contactForm" class="contact-form" data-reveal>
+        <label class="field">
+          <span data-en="NAME">NOMBRE</span>
+          <input name="nombre" required data-en-placeholder="Your name" placeholder="Tu nombre">
+        </label>
+        <label class="field">
+          <span data-en="EMAIL OR PHONE">CORREO O TELÉFONO</span>
+          <input name="contacto" required data-en-placeholder="How do I reach you back" placeholder="Cómo te respondo">
+        </label>
+        <label class="field">
+          <span data-en="PROJECT">PROYECTO</span>
+          <textarea name="mensaje" rows="4" required data-en-placeholder="What do you want to build?" placeholder="¿Qué quieres construir?"></textarea>
+        </label>
+        <button type="submit" class="form-submit" data-en="Send via WhatsApp">Enviar por WhatsApp</button>
+        <span class="form-note" data-en="The form opens WhatsApp with your message already written.">El formulario abre WhatsApp con tu mensaje ya escrito.</span>
+      </form>
+
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <span>© 2026 Carlos Palencia</span>
+    <span data-en="Full Stack Developer · Caracas, VE">Desarrollador Full Stack · Caracas, VE</span>
+    <a href="#top" class="to-top" data-en="Back to top ↑">Volver arriba ↑</a>
+  </footer>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
