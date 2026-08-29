@@ -429,25 +429,6 @@ input, textarea, button { font-family: inherit; }
   pointer-events: none;
 }
 
-.project-shot-empty {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background:
-    repeating-linear-gradient(45deg, rgba(255, 255, 255, .022) 0 12px, transparent 12px 24px),
-    #05060a;
-}
-
-.shot-placeholder {
-  padding: 10px 16px;
-  border: 1px dashed rgba(255, 255, 255, .16);
-  border-radius: 10px;
-  font-family: var(--mono);
-  font-size: 12px;
-  color: var(--muted-2);
-  letter-spacing: .04em;
-}
-
 .project-body { padding: 26px 28px 30px; }
 
 .project-head {
@@ -501,12 +482,6 @@ input, textarea, button { font-family: inherit; }
   font-family: var(--mono);
   font-size: 13px;
   letter-spacing: .02em;
-}
-
-.project-link-soon {
-  font-family: var(--mono);
-  font-size: 13px;
-  color: var(--muted-2);
 }
 
 /* ---------- Marquesina ---------- */
